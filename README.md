@@ -32,7 +32,7 @@ The main goal is to develop practical automation development skills, build a pro
 | # | Project | Status |
 |---|---|---|
 | 01 | Daily Business Report Automation | 🟢 Completed |
-| 02 | Automated Lead Generation System | 🔵 Planned |
+| 02 | Automated Lead Generation System | 🟢 Completed |
 | 03 | E-commerce Order Processing Automation | 🔵 Planned |
 
 ### 🟡 02 — Intermediate Automation Projects
